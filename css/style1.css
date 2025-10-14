@@ -1,0 +1,23 @@
+main {
+    height: 50vh;
+    width: 50vw;
+    
+    background-image: url("../images/flag.jpg");
+    background-size: cover;
+    opacity: 0.25;
+}
+
+p {
+    text-align: center;
+}
+
+hr {
+    margin: auto;
+    width: 80%;
+
+    border-top: solid black 2px;
+    border-right: solid black 2px;
+    border-left: solid black 2px;
+    border-bottom: solid blue 2px;
+    border-radius: 5px;
+}
